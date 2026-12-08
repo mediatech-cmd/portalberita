@@ -1,19 +1,23 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#060A2E" />
-  <meta name="description" content="Portal Pemberitaan Kegiatan, Event, dan Prestasi Civitas Akademika Fakultas Pertanian Universitas Jambi" />
+  <meta name="description"
+    content="Portal Pemberitaan Kegiatan, Event, dan Prestasi Civitas Akademika Fakultas Pertanian Universitas Jambi" />
   <title>FAPERTA News — Fakultas Pertanian Universitas Jambi</title>
 
   <!-- PWA Manifest via Data URI (1-File PWA Implementation) -->
-  <link rel="manifest" href='data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22FAPERTA%20News%20-%20Universitas%20Jambi%22%2C%22short_name%22%3A%22FAPERTA%20News%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23060A2E%22%2C%22theme_color%22%3A%22%232235E2%22%2C%22description%22%3A%22Portal%20Pemberitaan%20Kegiatan%2C%20Event%2C%20dan%20Prestasi%20Fakultas%20Pertanian%20UNJA%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%2520viewBox%3D%270%200%20512%20512%27%253E%253Crect%2520width%3D%27512%27%2520height%3D%27512%27%2520rx%3D%27120%27%2520fill%3D%27%25232235E2%27%2F%253E%253Ctext%2520x%3D%2750%2525%27%2520y%3D%2756%2525%27%2520font-family%3D%27sans-serif%27%2520font-weight%3D%27bold%27%2520font-size%3D%27220%27%2520fill%3D%27white%27%2520text-anchor%3D%27middle%27%2520dominant-baseline%3D%27middle%27%253EF%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D' />
+  <link rel="manifest"
+    href='data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22FAPERTA%20News%20-%20Universitas%20Jambi%22%2C%22short_name%22%3A%22FAPERTA%20News%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23060A2E%22%2C%22theme_color%22%3A%22%232235E2%22%2C%22description%22%3A%22Portal%20Pemberitaan%20Kegiatan%2C%20Event%2C%20dan%20Prestasi%20Fakultas%20Pertanian%20UNJA%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%2520viewBox%3D%270%200%20512%20512%27%253E%253Crect%2520width%3D%27512%27%2520height%3D%27512%27%2520rx%3D%27120%27%2520fill%3D%27%25232235E2%27%2F%253E%253Ctext%2520x%3D%2750%2525%27%2520y%3D%2756%2525%27%2520font-family%3D%27sans-serif%27%2520font-weight%3D%27bold%27%2520font-size%3D%27220%27%2520fill%3D%27white%27%2520text-anchor%3D%27middle%27%2520dominant-baseline%3D%27middle%27%253EF%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D' />
 
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -53,7 +57,8 @@
 
   <style>
     /* Reset & Full-Page Blogger Override */
-    html, body {
+    html,
+    body {
       margin: 0 !important;
       padding: 0 !important;
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -85,13 +90,11 @@
     .hero-fluted-overlay {
       position: absolute;
       inset: 0;
-      background-image: repeating-linear-gradient(
-        90deg,
-        rgba(255, 255, 255, 0.03) 0px,
-        rgba(255, 255, 255, 0.03) 1px,
-        transparent 1px,
-        transparent 38px
-      );
+      background-image: repeating-linear-gradient(90deg,
+          rgba(255, 255, 255, 0.03) 0px,
+          rgba(255, 255, 255, 0.03) 1px,
+          transparent 1px,
+          transparent 38px);
       mask-image: linear-gradient(to bottom, transparent 20%, rgba(0, 0, 0, 0.85) 100%);
       -webkit-mask-image: linear-gradient(to bottom, transparent 20%, rgba(0, 0, 0, 0.85) 100%);
       pointer-events: none;
@@ -130,34 +133,25 @@
       box-shadow: 0 14px 32px rgba(27, 47, 212, 0.28);
     }
 
-    /* Tata Letak Responsif Sidebar (Desktop) & Bottom Nav (Mobile) */
-    .desktop-sidebar {
-      display: none;
-    }
+    /* Tata Letak Responsif Top Nav-Header (Desktop) & Bottom Nav (Mobile) */
     .mobile-bottom-nav {
       display: flex;
     }
+
     .main-workspace {
       width: 100%;
-      padding-bottom: 92px; /* Ruang untuk bottom nav di HP */
+      padding-bottom: 92px;
+      /* Ruang untuk bottom nav di HP */
     }
 
     @media (min-width: 1024px) {
-      .desktop-sidebar {
-        display: flex;
-        position: fixed;
-        top: 0;
-        left: 0;
-        bottom: 0;
-        width: 260px;
-        z-index: 40;
-      }
       .mobile-bottom-nav {
         display: none !important;
       }
+
       .main-workspace {
-        margin-left: 260px;
-        width: calc(100% - 260px);
+        margin-left: 0;
+        width: 100%;
         padding-bottom: 40px;
       }
     }
@@ -166,13 +160,16 @@
     #faperta-app-root::-webkit-scrollbar {
       width: 7px;
     }
+
     #faperta-app-root::-webkit-scrollbar-track {
       background: #F4F6FA;
     }
+
     #faperta-app-root::-webkit-scrollbar-thumb {
       background: #CBD5E1;
       border-radius: 999px;
     }
+
     #faperta-app-root::-webkit-scrollbar-thumb:hover {
       background: #94A3B8;
     }
@@ -184,6 +181,7 @@
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
+
     .line-clamp-3 {
       display: -webkit-box;
       -webkit-line-clamp: 3;
@@ -193,88 +191,108 @@
 
     /* Animasi Halus */
     @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
+
     .animate-fade-up {
       animation: fadeSlideUp 0.28s ease-out forwards;
     }
   </style>
 </head>
+
 <body>
   <!-- Root Container Full-Page -->
   <div id="faperta-app-root">
-    <!-- DESKTOP FIXED SIDEBAR -->
-    <aside class="desktop-sidebar flex-col justify-between bg-[#060A2E] text-white border-r border-white/10 p-5 select-none">
-      <div>
-        <!-- Brand Logo -->
-        <div class="flex items-center gap-3 px-2 py-2 mb-7 cursor-pointer" data-nav="beranda">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2235E2] to-[#4F63FF] flex items-center justify-center shadow-glow shrink-0">
-            <i data-lucide="sprout" class="w-5 h-5 text-white"></i>
-          </div>
-          <div class="leading-tight">
-            <div class="font-extrabold text-base tracking-tight text-white">FAPERTA<span class="text-indigo-400">News</span></div>
-            <div class="text-[11px] text-indigo-200/80 font-medium">Universitas Jambi</div>
-          </div>
-        </div>
-
-        <!-- Preview Badge di Sidebar (Hanya tampil saat IS_PREVIEW === true) -->
-        <div id="sidebar-preview-badge" class="hidden mb-5 px-3 py-2 rounded-xl bg-amber-400/15 border border-amber-400/30 text-amber-200 text-xs flex items-center gap-2">
-          <i data-lucide="flask-conical" class="w-4 h-4 shrink-0 text-amber-300"></i>
-          <span>Mode Preview (In-Memory)</span>
-        </div>
-
-        <!-- Menu Navigasi Desktop -->
-        <nav class="space-y-1.5" id="desktop-nav-list">
-          <button data-nav="beranda" class="nav-item-desktop w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all text-indigo-100/80 hover:bg-white/10 hover:text-white">
-            <i data-lucide="home" class="w-4 h-4"></i>
-            <span>Beranda</span>
-          </button>
-          <button data-nav="berita" class="nav-item-desktop w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all text-indigo-100/80 hover:bg-white/10 hover:text-white">
-            <i data-lucide="newspaper" class="w-4 h-4"></i>
-            <span>Berita & Rilis</span>
-          </button>
-          <button data-nav="ajukan" class="nav-item-desktop w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all text-indigo-100/80 hover:bg-white/10 hover:text-white">
-            <i data-lucide="send" class="w-4 h-4"></i>
-            <span>Ajukan Konten</span>
-          </button>
-          <button data-nav="admin" id="desktop-nav-admin" class="hidden nav-item-desktop w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all text-indigo-100/80 hover:bg-white/10 hover:text-white">
-            <span class="flex items-center gap-3">
-              <i data-lucide="shield-check" class="w-4 h-4"></i>
-              <span>Panel Admin</span>
-            </span>
-            <span id="sidebar-pending-badge" class="hidden px-2 py-0.5 text-[11px] font-bold rounded-full bg-amber-400 text-slate-900">0</span>
-          </button>
-        </nav>
-      </div>
-
-      <!-- Footer Sidebar: Status Login Admin -->
-      <div class="pt-4 border-t border-white/10">
-        <button data-nav="akun" id="desktop-auth-btn" class="nav-item-desktop w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium bg-white/10 hover:bg-white/15 text-white transition-all">
-          <div class="w-8 h-8 rounded-full bg-[#2235E2] flex items-center justify-center shrink-0">
-            <i data-lucide="lock" class="w-4 h-4 text-white"></i>
-          </div>
-          <div class="text-left overflow-hidden">
-            <div id="sidebar-auth-title" class="text-xs font-semibold truncate">Login Admin</div>
-            <div id="sidebar-auth-sub" class="text-[11px] text-indigo-200/75 truncate">Humas FAPERTA</div>
-          </div>
-        </button>
-      </div>
-    </aside>
-
     <!-- MAIN CONTENT WORKSPACE -->
     <main class="main-workspace flex-1 min-h-screen flex flex-col">
       <!-- Top Preview Banner (Hanya dirender saat IS_PREVIEW === true) -->
-      <div id="top-preview-banner" class="hidden bg-amber-50 border-b border-amber-200 px-4 py-2 text-xs text-amber-900 flex flex-wrap items-center justify-between gap-2">
+      <div id="top-preview-banner"
+        class="hidden bg-amber-50 border-b border-amber-200 px-4 py-2 text-xs text-amber-900 flex flex-wrap items-center justify-between gap-2">
         <div class="flex items-center gap-2 font-medium">
           <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0"></i>
-          <span><strong>Mode Preview Aktif:</strong> Menggunakan data simulasi di memori sementara (tidak terhubung ke Firebase).</span>
+          <span><strong>Mode Preview Aktif:</strong> Menggunakan data simulasi di memori sementara (tidak terhubung ke
+            Firebase).</span>
         </div>
         <span class="text-[11px] text-amber-700">Ubah <code>IS_PREVIEW = false</code> saat deploy produksi.</span>
       </div>
 
+      <!-- Desktop Sticky Top Nav-Header -->
+      <header id="desktop-top-header"
+        class="hidden lg:block sticky top-0 z-40 bg-[#060A2E]/95 backdrop-blur-md text-white border-b border-white/10 select-none">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+          <!-- Brand Logo & Preview Badge -->
+          <div class="flex items-center gap-3 shrink-0">
+            <div class="flex items-center gap-3 cursor-pointer" data-nav="beranda">
+              <div
+                class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#2235E2] to-[#4F63FF] flex items-center justify-center shadow-glow shrink-0">
+                <i data-lucide="sprout" class="w-5 h-5 text-white"></i>
+              </div>
+              <div class="leading-tight">
+                <div class="font-extrabold text-base tracking-tight text-white">FAPERTA<span
+                    class="text-indigo-400">News</span></div>
+                <div class="text-[11px] text-indigo-200/80 font-medium">Universitas Jambi</div>
+              </div>
+            </div>
+
+            <!-- Preview Badge di Top Header (Hanya tampil saat IS_PREVIEW === true) -->
+            <div id="sidebar-preview-badge"
+              class="hidden px-2.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-200 text-[11px] font-medium flex items-center gap-1.5 whitespace-nowrap">
+              <i data-lucide="flask-conical" class="w-3.5 h-3.5 shrink-0 text-amber-300"></i>
+              <span>Mode Preview (In-Memory)</span>
+            </div>
+          </div>
+
+          <!-- Menu Navigasi Horizontal Desktop -->
+          <nav class="flex items-center gap-1.5" id="desktop-nav-list">
+            <button data-nav="beranda"
+              class="nav-item-desktop px-4 py-2 rounded-full text-sm font-medium transition-all flex items-center gap-2 whitespace-nowrap text-indigo-100/80 hover:bg-white/10 hover:text-white">
+              <i data-lucide="home" class="w-4 h-4"></i>
+              <span>Beranda</span>
+            </button>
+            <button data-nav="berita"
+              class="nav-item-desktop px-4 py-2 rounded-full text-sm font-medium transition-all flex items-center gap-2 whitespace-nowrap text-indigo-100/80 hover:bg-white/10 hover:text-white">
+              <i data-lucide="newspaper" class="w-4 h-4"></i>
+              <span>Berita &amp; Rilis</span>
+            </button>
+            <button data-nav="ajukan"
+              class="nav-item-desktop px-4 py-2 rounded-full text-sm font-medium transition-all flex items-center gap-2 whitespace-nowrap text-indigo-100/80 hover:bg-white/10 hover:text-white">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Ajukan Konten</span>
+            </button>
+            <button data-nav="admin" id="desktop-nav-admin"
+              class="hidden nav-item-desktop px-4 py-2 rounded-full text-sm font-medium transition-all flex items-center gap-2 whitespace-nowrap text-indigo-100/80 hover:bg-white/10 hover:text-white">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              <span>Panel Admin</span>
+              <span id="sidebar-pending-badge"
+                class="hidden px-1.5 py-0.5 text-[10px] font-bold rounded-full bg-amber-400 text-slate-900">0</span>
+            </button>
+          </nav>
+
+          <!-- Tombol Login Admin / Akun -->
+          <button data-nav="akun" id="desktop-auth-btn"
+            class="nav-item-desktop flex items-center gap-2.5 pl-2 pr-4 py-1.5 rounded-full text-sm font-medium bg-white/10 hover:bg-white/15 border border-white/15 text-white transition-all shrink-0">
+            <div class="w-7 h-7 rounded-full bg-[#2235E2] flex items-center justify-center shrink-0">
+              <i data-lucide="lock" class="w-3.5 h-3.5 text-white"></i>
+            </div>
+            <div class="text-left leading-tight max-w-[140px]">
+              <div id="sidebar-auth-title" class="text-xs font-semibold truncate">Login Admin</div>
+              <div id="sidebar-auth-sub" class="text-[11px] text-indigo-200/75 truncate">Humas FAPERTA</div>
+            </div>
+          </button>
+        </div>
+      </header>
+
       <!-- Mobile Top Bar -->
-      <header class="lg:hidden sticky top-0 z-30 bg-[#060A2E]/95 backdrop-blur-md text-white px-4 py-3 flex items-center justify-between border-b border-white/10">
+      <header
+        class="lg:hidden sticky top-0 z-30 bg-[#060A2E]/95 backdrop-blur-md text-white px-4 py-3 flex items-center justify-between border-b border-white/10">
         <div class="flex items-center gap-2.5 cursor-pointer" data-nav="beranda">
           <div class="w-8 h-8 rounded-lg bg-[#2235E2] flex items-center justify-center">
             <i data-lucide="sprout" class="w-4 h-4 text-white"></i>
@@ -284,7 +302,8 @@
             <div class="text-[10px] text-indigo-200/80">Fakultas Pertanian UNJA</div>
           </div>
         </div>
-        <button data-nav="ajukan" class="px-3.5 py-1.5 rounded-full bg-[#2235E2] text-white text-xs font-semibold flex items-center gap-1.5 shadow-glow">
+        <button data-nav="ajukan"
+          class="px-3.5 py-1.5 rounded-full bg-[#2235E2] text-white text-xs font-semibold flex items-center gap-1.5 shadow-glow">
           <i data-lucide="plus" class="w-3.5 h-3.5"></i>
           <span>Ajukan</span>
         </button>
@@ -295,43 +314,53 @@
 
       <!-- Footer -->
       <footer class="mt-auto border-t border-slate-200/80 bg-white px-6 py-6 text-center text-xs text-slate-500">
-        <p class="font-semibold text-slate-700">Portal Pemberitaan Civitas Akademika — Fakultas Pertanian Universitas Jambi</p>
+        <p class="font-semibold text-slate-700">Portal Pemberitaan Civitas Akademika — Fakultas Pertanian Universitas
+          Jambi</p>
         <p class="mt-1">Jl. Jambi - Muara Bulian KM. 15, Mendalo Darat, Kab. Muaro Jambi, Jambi</p>
       </footer>
     </main>
 
     <!-- MOBILE FLOATING GLASS BOTTOM NAVIGATION -->
-    <nav class="mobile-bottom-nav fixed bottom-3 left-3 right-3 z-40 glass-light rounded-2xl shadow-xl px-2 py-2 justify-around items-center">
-      <button data-nav="beranda" class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
+    <nav
+      class="mobile-bottom-nav fixed bottom-3 left-3 right-3 z-40 glass-light rounded-2xl shadow-xl px-2 py-2 justify-around items-center">
+      <button data-nav="beranda"
+        class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
         <i data-lucide="home" class="w-5 h-5"></i>
         <span class="text-[10px] font-semibold">Beranda</span>
       </button>
-      <button data-nav="berita" class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
+      <button data-nav="berita"
+        class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
         <i data-lucide="newspaper" class="w-5 h-5"></i>
         <span class="text-[10px] font-semibold">Berita</span>
       </button>
-      <button data-nav="ajukan" class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
+      <button data-nav="ajukan"
+        class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
         <i data-lucide="send" class="w-5 h-5"></i>
         <span class="text-[10px] font-semibold">Ajukan</span>
       </button>
-      <button data-nav="admin" id="mobile-nav-admin" class="hidden nav-item-mobile relative flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
+      <button data-nav="admin" id="mobile-nav-admin"
+        class="hidden nav-item-mobile relative flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
         <i data-lucide="shield-check" class="w-5 h-5"></i>
         <span class="text-[10px] font-semibold">Admin</span>
         <span id="mobile-pending-dot" class="hidden absolute top-1 right-2 w-2 h-2 rounded-full bg-amber-500"></span>
       </button>
-      <button data-nav="akun" class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
+      <button data-nav="akun"
+        class="nav-item-mobile flex flex-col items-center gap-1 px-3 py-1.5 rounded-xl text-slate-500 transition-all">
         <i data-lucide="user-cog" class="w-5 h-5"></i>
         <span class="text-[10px] font-semibold">Akun</span>
       </button>
     </nav>
 
     <!-- MODAL OVERLAY (Artikel / Konfirmasi / Form Admin) -->
-    <div id="modal-overlay" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
-      <div id="modal-content" class="bg-white rounded-3xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto animate-fade-up"></div>
+    <div id="modal-overlay"
+      class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+      <div id="modal-content"
+        class="bg-white rounded-3xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto animate-fade-up"></div>
     </div>
 
     <!-- TOAST NOTIFICATION -->
-    <div id="toast-container" class="fixed top-5 right-5 z-[60] flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+    <div id="toast-container"
+      class="fixed top-5 right-5 z-[60] flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
   </div>
 
   <!-- MAIN APPLICATION SCRIPT (ES MODULE) -->
@@ -941,7 +970,7 @@
         state.admins.unshift({ id: docRef.id, ...adminProfile });
       } finally {
         if (secondaryApp) {
-          await deleteApp(secondaryApp).catch(() => {});
+          await deleteApp(secondaryApp).catch(() => { });
         }
       }
     }
@@ -1006,10 +1035,13 @@
         const target = btn.getAttribute("data-nav");
         if (target === state.activeRoute) {
           btn.classList.add("bg-[#2235E2]", "text-white", "shadow-glow");
-          btn.classList.remove("text-indigo-100/80", "hover:bg-white/10");
+          btn.classList.remove("text-indigo-100/80", "hover:bg-white/10", "bg-white/10", "hover:bg-white/15");
         } else {
-          btn.classList.remove("bg-[#2235E2]", "text-white", "shadow-glow");
-          if (target !== "akun") {
+          btn.classList.remove("bg-[#2235E2]", "shadow-glow");
+          if (target === "akun") {
+            btn.classList.add("bg-white/10", "hover:bg-white/15", "text-white");
+          } else {
+            btn.classList.remove("text-white");
             btn.classList.add("text-indigo-100/80", "hover:bg-white/10");
           }
         }
@@ -1187,12 +1219,12 @@
             </div>
 
             ${state.isLoading ? renderLoadingSkeleton() : (
-              latestGrid.length === 0
-                ? renderEmptyState("Belum Ada Berita Terpublikasi", "Jadilah yang pertama mengirimkan rilis kegiatan atau prestasi civitas Fakultas Pertanian UNJA.", true)
-                : `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          latestGrid.length === 0
+            ? renderEmptyState("Belum Ada Berita Terpublikasi", "Jadilah yang pertama mengirimkan rilis kegiatan atau prestasi civitas Fakultas Pertanian UNJA.", true)
+            : `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                     ${latestGrid.map((item, idx) => renderNewsCard(item, idx === 0 && item.unggulan)).join("")}
                   </div>`
-            )}
+        )}
           </section>
         </div>
       `;
@@ -1300,27 +1332,26 @@
           <!-- Filter Chips -->
           <div class="flex flex-wrap gap-2 mb-7">
             ${categories.map((cat) => {
-              const active = state.selectedCategory === cat;
-              return `
-                <button data-cat-filter="${escapeHtml(cat)}" class="px-4 py-2 rounded-full text-xs font-semibold transition-all ${
-                  active
-                    ? "bg-[#2235E2] text-white shadow-glow"
-                    : "bg-white text-slate-600 border border-slate-200 hover:border-indigo-300 hover:text-[#2235E2]"
-                }">
+        const active = state.selectedCategory === cat;
+        return `
+                <button data-cat-filter="${escapeHtml(cat)}" class="px-4 py-2 rounded-full text-xs font-semibold transition-all ${active
+            ? "bg-[#2235E2] text-white shadow-glow"
+            : "bg-white text-slate-600 border border-slate-200 hover:border-indigo-300 hover:text-[#2235E2]"
+          }">
                   ${escapeHtml(cat)}
                 </button>
               `;
-            }).join("")}
+      }).join("")}
           </div>
 
           <!-- Grid Hasil -->
           ${state.isLoading ? renderLoadingSkeleton() : (
-            filtered.length === 0
-              ? renderEmptyState("Tidak Ada Berita Ditemukan", "Coba ubah kata kunci pencarian atau pilih kategori lain.", false)
-              : `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          filtered.length === 0
+            ? renderEmptyState("Tidak Ada Berita Ditemukan", "Coba ubah kata kunci pencarian atau pilih kategori lain.", false)
+            : `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                   ${filtered.map((item) => renderNewsCard(item, false)).join("")}
                 </div>`
-          )}
+        )}
         </div>
       `;
     }
@@ -1429,14 +1460,12 @@
 
           <!-- Switch Tabs: Formulir vs Cek Status -->
           <div class="inline-flex p-1.5 rounded-full bg-white border border-slate-200 shadow-sm mb-6">
-            <button data-ajukan-tab="form" class="px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all ${
-              state.activeAjukanTab === "form" ? "bg-[#2235E2] text-white shadow-glow" : "text-slate-600 hover:text-slate-900"
-            }">
+            <button data-ajukan-tab="form" class="px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all ${state.activeAjukanTab === "form" ? "bg-[#2235E2] text-white shadow-glow" : "text-slate-600 hover:text-slate-900"
+        }">
               Formulir Pengajuan
             </button>
-            <button data-ajukan-tab="cek" class="px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all ${
-              state.activeAjukanTab === "cek" ? "bg-[#2235E2] text-white shadow-glow" : "text-slate-600 hover:text-slate-900"
-            }">
+            <button data-ajukan-tab="cek" class="px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all ${state.activeAjukanTab === "cek" ? "bg-[#2235E2] text-white shadow-glow" : "text-slate-600 hover:text-slate-900"
+        }">
               Cek Status Tiket
             </button>
           </div>
@@ -1762,22 +1791,19 @@
 
           <!-- Sub-Tabs Admin -->
           <div class="flex flex-wrap gap-2 mb-6">
-            <button data-admin-tab="moderasi" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 ${
-              state.activeAdminTab === "moderasi" ? "bg-[#060A2E] text-white" : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
-            }">
+            <button data-admin-tab="moderasi" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 ${state.activeAdminTab === "moderasi" ? "bg-[#060A2E] text-white" : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
+        }">
               <i data-lucide="clipboard-check" class="w-4 h-4"></i>
               <span>Moderasi Pengajuan</span>
               ${pendingCount > 0 ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-400 text-slate-900">${pendingCount}</span>` : ""}
             </button>
-            <button data-admin-tab="berita" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 ${
-              state.activeAdminTab === "berita" ? "bg-[#060A2E] text-white" : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
-            }">
+            <button data-admin-tab="berita" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 ${state.activeAdminTab === "berita" ? "bg-[#060A2E] text-white" : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
+        }">
               <i data-lucide="file-text" class="w-4 h-4"></i>
               <span>Kelola Berita (${state.berita.length})</span>
             </button>
-            <button data-admin-tab="admins" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 ${
-              state.activeAdminTab === "admins" ? "bg-[#060A2E] text-white" : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
-            }">
+            <button data-admin-tab="admins" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 ${state.activeAdminTab === "admins" ? "bg-[#060A2E] text-white" : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
+        }">
               <i data-lucide="user-plus" class="w-4 h-4"></i>
               <span>Kelola Akun Admin</span>
             </button>
@@ -1799,14 +1825,13 @@
             <h3 class="text-base font-bold text-slate-900">Antrean Pengajuan Civitas</h3>
             <div class="flex gap-1.5">
               ${[
-                { key: "pending", label: "Menunggu" },
-                { key: "approved", label: "Disetujui" },
-                { key: "rejected", label: "Ditolak" },
-                { key: "semua", label: "Semua" }
-              ].map((f) => `
-                <button data-mod-filter="${f.key}" class="px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
-                  state.moderasiFilter === f.key ? "bg-indigo-50 text-[#2235E2]" : "text-slate-500 hover:bg-slate-100"
-                }">${f.label}</button>
+          { key: "pending", label: "Menunggu" },
+          { key: "approved", label: "Disetujui" },
+          { key: "rejected", label: "Ditolak" },
+          { key: "semua", label: "Semua" }
+        ].map((f) => `
+                <button data-mod-filter="${f.key}" class="px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${state.moderasiFilter === f.key ? "bg-indigo-50 text-[#2235E2]" : "text-slate-500 hover:bg-slate-100"
+          }">${f.label}</button>
               `).join("")}
             </div>
           </div>
@@ -2463,4 +2488,5 @@
     bootstrap();
   </script>
 </body>
+
 </html>
